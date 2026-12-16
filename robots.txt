@@ -16,4 +16,4 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
-Sitemap: https://umar-sultonov.workers.dev/sitemap.xml
+Sitemap: https://umar-sultonov.pages.dev/sitemap.xml
