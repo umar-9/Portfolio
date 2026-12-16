@@ -200,6 +200,113 @@ li {
     color: white;
 }
 
+.profile-links a,
+#resources > p a {
+    color: #b9d8ff;
+}
+
+.resource-list .list-group-item {
+    color: #e0e0e0;
+    background-color: #18222c;
+    border-color: #2c3e50;
+}
+
+.resource-list .list-group-item:hover,
+.resource-list .list-group-item:focus {
+    color: white;
+    background-color: #243444;
+}
+
+.resource-tag {
+    margin-left: 0.4rem;
+    color: #b9d8ff;
+    font-size: 0.9rem;
+}
+
+.interview-pack {
+    display: grid;
+    grid-template-columns: minmax(180px, 0.8fr) minmax(0, 1.2fr);
+    gap: 2rem;
+    align-items: center;
+    padding: 1.5rem;
+    background-color: #18222c;
+    border: 1px solid #2c3e50;
+    border-radius: 5px;
+}
+
+.interview-pack-preview {
+    position: relative;
+    min-height: 290px;
+    padding: 1.5rem;
+    overflow: hidden;
+    background: #dce3e9;
+    border-radius: 4px;
+}
+
+.preview-label {
+    position: absolute;
+    z-index: 1;
+    top: 0.75rem;
+    right: 0.75rem;
+    padding: 0.3rem 0.55rem;
+    color: white;
+    background-color: #18222c;
+    border-radius: 3px;
+    font-size: 0.8rem;
+}
+
+.preview-page {
+    display: flex;
+    min-height: 250px;
+    flex-direction: column;
+    gap: 0.8rem;
+    padding: 1rem;
+    color: #17212b;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    filter: blur(5px);
+}
+
+.preview-page h3 {
+    margin: 0;
+    font-size: 1.15rem;
+}
+
+.preview-page strong,
+.preview-page b {
+    font-size: 0.8rem;
+}
+
+.preview-rule {
+    width: 100%;
+    height: 2px;
+    background-color: #b7c3ce;
+}
+
+.preview-lines {
+    height: 30px;
+    background: repeating-linear-gradient(to bottom, #b7c3ce 0 1px, transparent 1px 9px);
+}
+
+.preview-lines.short {
+    width: 75%;
+}
+
+.interview-pack-copy p {
+    color: #e0e0e0;
+}
+
+@media (max-width: 700px) {
+    .interview-pack {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
+
+    .interview-pack-preview {
+        min-height: 250px;
+    }
+}
+
 /* Bits from other pages */
 #quote {
     color: white;
