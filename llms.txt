@@ -1,0 +1,8 @@
+# Umar Sultonov
+
+> Engineering undergraduate (MEng, Sidney Sussex College, University of Cambridge) specializing in Electronic & Information Engineering, hardware/FPGA design, and STEM tutoring.
+
+## Key Pages
+- [Home & Overview](https://umar-sultonov.pages.dev/): Summary of engineering background, technical skills, and contact details.
+- [Projects](https://umar-sultonov.pages.dev/projects.html): RISC-V SystemVerilog processor, XJTAG boundary-scan automation, and analog/embedded hardware builds.
+- [Private Tuition](https://umar-sultonov.pages.dev/tuition.html): GCSE, A-Level, and Oxbridge Engineering admissions tutoring.
