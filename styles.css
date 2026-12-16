@@ -146,6 +146,10 @@ html {
     color: white;
 }
 
+#introduction h1 {
+    font-family: 'Syne', sans-serif;
+}
+
 p {
     font-size: 115%;
 }
