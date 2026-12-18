@@ -13,7 +13,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="icon" type="image/x-icon" sizes="48x48" href="/images/favicon.ico">
     <title>Umar Sultonov | University of Cambridge Engineering & Student Tutor</title>
 
     <!-- SEO & GEO Metadata -->
@@ -33,59 +33,58 @@
     {
         "@context": "https://schema.org",
         "@graph": [
-        {
-            "@type": "Person",
-            "@id": "https://umar-sultonov.pages.dev/#person",
-            "name": "Umar Sultonov",
-            "givenName": "Umar",
-            "familyName": "Sultonov",
-            "url": "https://umar-sultonov.pages.dev/",
-            "jobTitle": "Engineering Undergraduate & Student Tutor",
-            "description": "Engineering undergraduate at Sidney Sussex College, University of Cambridge, and GCSE and A-Level Mathematics, Further Mathematics, and Physics student tutor.",
-            "affiliation": {
-            "@type": "CollegeOrUniversity",
-            "name": "University of Cambridge",
-            "department": {
-                "@type": "Organization",
-                "name": "Sidney Sussex College"
-            }
+            {
+                "@type": "WebSite",
+                "@id": "https://umar-sultonov.pages.dev/#website",
+                "name": "Umar Sultonov",
+                "url": "https://umar-sultonov.pages.dev/"
             },
-            "alumniOf": [
+            {
+                "@type": "Person",
+                "@id": "https://umar-sultonov.pages.dev/#person",
+                "name": "Umar Sultonov",
+                "givenName": "Umar",
+                "familyName": "Sultonov",
+                "url": "https://umar-sultonov.pages.dev/",
+                "jobTitle": "Engineering Undergraduate & Student Tutor",
+                "description": "Engineering undergraduate at Sidney Sussex College, University of Cambridge, and GCSE and A-Level Mathematics, Further Mathematics, and Physics student tutor.",
+                "affiliation": {
+                    "@type": "CollegeOrUniversity",
+                    "name": "University of Cambridge",
+                    "department": {
+                        "@type": "Organization",
+                        "name": "Sidney Sussex College"
+                    }
+                },
+                "knowsAbout": [
+                    "Mathematics",
+                    "Further Mathematics",
+                    "Physics",
+                    "Mechanical and Electrical Engineering",
+                    "GCSE Mathematics Tuition",
+                    "A-Level Mathematics Tuition",
+                    "University of Cambridge Engineering Admissions"
+                ],
+                "sameAs": [
+                    "https://github.com/umar-9",
+                    "https://www.linkedin.com/in/umar-sultonov/",
+                    "https://www.superprof.co.uk/cambridge-university-engineer-providing-online-tuition-level-gcse-maths-further-maths-with-tailored-support-and-academic.html"
+                ]
+            },
             {
                 "@type": "EducationalOrganization",
-                "name": "King Edward VI Grammar School, Chelmsford"
+                "@id": "https://umar-sultonov.pages.dev/#tuition",
+                "name": "Umar Sultonov — Student Tutor",
+                "url": "https://umar-sultonov.pages.dev/",
+                "founder": {
+                    "@id": "https://umar-sultonov.pages.dev/#person"
+                },
+                "areaServed": [
+                    { "@type": "City", "name": "Cambridge" },
+                    { "@type": "City", "name": "Chelmsford" },
+                    { "@type": "Country", "name": "United Kingdom" }
+                ]
             }
-            ],
-            "knowsAbout": [
-            "Mathematics",
-            "Further Mathematics",
-            "Physics",
-            "Mechanical and Electrical Engineering",
-            "GCSE Mathematics Tuition",
-            "A-Level Mathematics Tuition",
-            "University of Cambridge Engineering Admissions"
-            ],
-            "sameAs": [
-            "https://github.com/umar-9",
-            "https://www.linkedin.com/in/YOUR-LINKEDIN-SLUG",
-            "https://www.findtutors.co.uk/YOUR-FINDTUTORS-URL",
-            "https://www.superprof.co.uk/YOUR-SUPERPROF-URL"
-            ]
-        },
-        {
-            "@type": "EducationalOrganization",
-            "@id": "https://umar-sultonov.pages.dev/#tutoring",
-            "name": "Umar Sultonov — Student Tutor",
-            "url": "https://umar-sultonov.pages.dev/",
-            "founder": {
-            "@id": "https://umar-sultonov.pages.dev/#person"
-            },
-            "areaServed": [
-            { "@type": "City", "name": "Cambridge" },
-            { "@type": "City", "name": "Chelmsford" },
-            { "@type": "Country", "name": "United Kingdom" }
-            ]
-        }
         ]
     }
     </script>
